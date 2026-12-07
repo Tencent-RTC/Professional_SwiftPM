@@ -23,23 +23,23 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "TXLiteAVSDK_Professional",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21648/TXLiteAVSDK_Professional.xcframework.zip",
-            checksum: "da8fc015ce56b53968c2b2d9b460c7441880f45f1d599b4bdd09f21c2e2ab8e0"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21659/TXLiteAVSDK_Professional.xcframework.zip",
+            checksum: "d7b7814f40d37977a851fcb9a24c4e96bcf8a23493ed33f4abffa126f232d1fe"
         ),
         .binaryTarget(
             name: "TXFFmpeg",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21648/TXFFmpeg.xcframework.zip",
-            checksum: "e18c0eed4f3cac62d43ecaf5e386c2e82cf158aaf96fc388ad9da5b360534793"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21659/TXFFmpeg.xcframework.zip",
+            checksum: "2b0bb184a0ee08742672c7b73d953d02aa895889ac729694d8630529a5cade7c"
         ),
         .binaryTarget(
             name: "TXSoundTouch",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21648/TXSoundTouch.xcframework.zip",
-            checksum: "3c24f9f58550ae136023a4624ea4f3ebdd35ede09bf8d10dc608786de70171fa"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21659/TXSoundTouch.xcframework.zip",
+            checksum: "222e6275066fa289c088f84913a7a2970ce6c4c3194a63ee02b2e6dd3a1ad991"
         ),
         .binaryTarget(
             name: "TXLiteAVSDK_ReplayKitExt",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21648/TXLiteAVSDK_ReplayKitExt.xcframework.zip",
-            checksum: "11ecc1c8a8bb9afff8e8a102c2d65dd29902548335bb6a3ffb0ef1869b63e06f"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/professional/13.6.0.21659/TXLiteAVSDK_ReplayKitExt.xcframework.zip",
+            checksum: "725e6ad42f0a5627096d190264e43c0d5cb6ffdaca0968d54cb8193cbeedc1cd"
         ),
         .target(
             name: "Professional_SwiftPM",
